@@ -25,7 +25,27 @@ I build AI that keeps working after the demo: agents that test real websites, ev
 
 ### Stack
 
-<img src="assets/stack.svg" width="100%" alt="Python, TypeScript, Rust, Next.js, Astro, Supabase, PostgreSQL, whisper.cpp, Claude Code, MCP, Gemini" />
+<p>
+  <img src="https://cdn.simpleicons.org/python" height="30" alt="Python" title="Python" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/typescript" height="30" alt="TypeScript" title="TypeScript" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/rust/000000/FAF9F5" height="30" alt="Rust" title="Rust" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/cplusplus" height="30" alt="C++" title="C++" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/nextdotjs/000000/FAF9F5" height="30" alt="Next.js" title="Next.js" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/astro" height="30" alt="Astro" title="Astro" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/supabase" height="30" alt="Supabase" title="Supabase" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/postgresql" height="30" alt="PostgreSQL" title="PostgreSQL" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/githubactions" height="30" alt="GitHub Actions" title="GitHub Actions" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/vercel/000000/FAF9F5" height="30" alt="Vercel" title="Vercel" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/railway/0B0D0E/FAF9F5" height="30" alt="Railway" title="Railway" />&nbsp;&nbsp;&nbsp;
+</p>
+<p>
+  <img src="https://cdn.simpleicons.org/claude" height="30" alt="Claude Code" title="Claude Code" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/replit" height="30" alt="Replit" title="Replit" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/googlegemini" height="30" alt="Gemini" title="Gemini" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/modelcontextprotocol/000000/FAF9F5" height="30" alt="MCP" title="MCP" />&nbsp;&nbsp;&nbsp;
+</p>
+
+<img src="assets/ai-team.svg" width="100%" alt="Four AI engineers: Claude Code, Codex, Devin and Replit. Zero merge rights. They write fast. Every diff still goes through the one reviewer who can't be prompt-injected." />
 
 <br/>
 
