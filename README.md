@@ -39,8 +39,10 @@ I build AI that keeps working after the demo: agents that test real websites, ev
   <img src="https://cdn.simpleicons.org/railway/0B0D0E/FAF9F5" height="30" alt="Railway" title="Railway" />&nbsp;&nbsp;&nbsp;
 </p>
 <p>
-  <img src="https://cdn.simpleicons.org/claude" height="30" alt="Claude Code" title="Claude Code" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/replit" height="30" alt="Replit" title="Replit" />&nbsp;&nbsp;&nbsp;
+  <img src="assets/logos/claudecode.svg" height="30" alt="Claude Code" title="Claude Code" />&nbsp;&nbsp;&nbsp;
+  <img src="assets/logos/codex.svg" height="30" alt="Codex" title="Codex" />&nbsp;&nbsp;&nbsp;
+  <img src="assets/logos/devin.svg" height="30" alt="Devin" title="Devin" />&nbsp;&nbsp;&nbsp;
+  <img src="assets/logos/replit.svg" height="30" alt="Replit" title="Replit" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/googlegemini" height="30" alt="Gemini" title="Gemini" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/modelcontextprotocol/000000/FAF9F5" height="30" alt="MCP" title="MCP" />&nbsp;&nbsp;&nbsp;
 </p>
