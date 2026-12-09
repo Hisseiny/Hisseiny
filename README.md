@@ -32,6 +32,12 @@ I build AI that keeps working after the demo: agents that test real websites, ev
 ### Lately
 
 <!--START_SECTION:activity-->
+1. 🎉 Merged PR [#228](https://github.com/Hisseiny/Horama-/pull/228) in [Hisseiny/Horama-](https://github.com/Hisseiny/Horama-)
+2. 💪 Opened PR [#228](https://github.com/Hisseiny/Horama-/pull/228) in [Hisseiny/Horama-](https://github.com/Hisseiny/Horama-)
+3. 🗣 Commented on [#8](https://github.com/Hisseiny/eugenia-school-website/pull/8#issuecomment-6811293061) in [Hisseiny/eugenia-school-website](https://github.com/Hisseiny/eugenia-school-website)
+4. 🗣 Commented on [#8](https://github.com/Hisseiny/eugenia-school-website/pull/8#issuecomment-6811059159) in [Hisseiny/eugenia-school-website](https://github.com/Hisseiny/eugenia-school-website)
+5. 🗣 Commented on [#3](https://github.com/Hisseiny/eugenia-school-website/issues/3#issuecomment-6811444651) in [Hisseiny/eugenia-school-website](https://github.com/Hisseiny/eugenia-school-website)
+6. 🎉 Merged PR [#8](https://github.com/Hisseiny/eugenia-school-website/pull/8) in [Hisseiny/eugenia-school-website](https://github.com/Hisseiny/eugenia-school-website)
 <!--END_SECTION:activity-->
 
 <picture>
