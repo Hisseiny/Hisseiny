@@ -1,4 +1,4 @@
-<img src="assets/header.svg" width="100%" alt="hisseiny, certified AI builder. I turn ideas into AI people actually use, and I love every part of it." />
+<img src="assets/header.svg" width="100%" alt="Certified AI builder. I turn ideas into AI people actually use, and I love every part of it." />
 
 <br/>
 
