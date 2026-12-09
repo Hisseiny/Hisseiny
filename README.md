@@ -43,11 +43,15 @@ I build AI that keeps working after the demo: agents that test real websites, ev
   <img src="assets/logos/codex.svg" height="30" alt="Codex" title="Codex" />&nbsp;&nbsp;&nbsp;
   <img src="assets/logos/devin.svg" height="30" alt="Devin" title="Devin" />&nbsp;&nbsp;&nbsp;
   <img src="assets/logos/replit.svg" height="30" alt="Replit" title="Replit" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/googlegemini" height="30" alt="Gemini" title="Gemini" />&nbsp;&nbsp;&nbsp;
+  <img src="assets/logos/gemini.svg" height="30" alt="Gemini" title="Gemini" />&nbsp;&nbsp;&nbsp;
+  <img src="assets/logos/mistral.svg" height="30" alt="Mistral" title="Mistral" />&nbsp;&nbsp;&nbsp;
+  <img src="assets/logos/n8n.svg" height="30" alt="n8n" title="n8n" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/modelcontextprotocol/000000/FAF9F5" height="30" alt="MCP" title="MCP" />&nbsp;&nbsp;&nbsp;
 </p>
 
-<img src="assets/ai-team.svg" width="100%" alt="Four AI engineers: Claude Code, Codex, Devin and Replit. Zero merge rights. They write fast. Every diff still goes through the one reviewer who can't be prompt-injected." />
+<img src="assets/ai-team.svg" width="100%" alt="Six AI engineers: Claude Code, Codex, Devin, Replit, Gemini and Mistral. Zero merge rights. They write fast. Every diff still goes through the one reviewer who can't be prompt-injected." />
+
+<img src="assets/quote.svg" width="100%" alt="Taste is a new core skill. Greg Brockman, president of OpenAI, on X. Taste, vision, agency and judgment turn AI output into something worth shipping." />
 
 <br/>
 

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Taste is a new core skill. Greg Brockman, OpenAI president. Taste, vision, agency and judgment are what turn AI output into something worth shipping.">
+<style>
+.q{font:600 58px 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI Variable Display', 'Segoe UI', Helvetica, Arial, sans-serif;fill:#FAF9F5;letter-spacing:-.035em}
+.wd{opacity:0;animation:wd 1s cubic-bezier(.32,.72,0,1) forwards}@keyframes wd{to{opacity:1}}
+.by{font:400 18px 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI Variable Display', 'Segoe UI', Helvetica, Arial, sans-serif;fill:#B0AEA5}
+.p{font:400 22px 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI Variable Display', 'Segoe UI', Helvetica, Arial, sans-serif;fill:#FAF9F5;letter-spacing:-.01em}
+.qm{opacity:0;animation:wd .8s cubic-bezier(.32,.72,0,1) forwards}
+@media (prefers-reduced-motion:reduce){.wd,.qm{animation:none;opacity:1}}
+</style>
+<rect width="1200" height="330" rx="24" fill="#141413"/>
+<g class="qm" fill="#D97757"><rect x="56" y="58" width="8" height="8" rx="1.5"/><rect x="65" y="58" width="8" height="8" rx="1.5"/><rect x="83" y="58" width="8" height="8" rx="1.5"/><rect x="92" y="58" width="8" height="8" rx="1.5"/><rect x="56" y="67" width="8" height="8" rx="1.5"/><rect x="65" y="67" width="8" height="8" rx="1.5"/><rect x="83" y="67" width="8" height="8" rx="1.5"/><rect x="92" y="67" width="8" height="8" rx="1.5"/><rect x="65" y="76" width="8" height="8" rx="1.5"/><rect x="92" y="76" width="8" height="8" rx="1.5"/><rect x="56" y="85" width="8" height="8" rx="1.5"/><rect x="83" y="85" width="8" height="8" rx="1.5"/></g>
+<text x="52" y="170" class="q"><tspan class="wd" style="animation-delay:0.20s">Taste </tspan><tspan class="wd" style="animation-delay:0.32s">is </tspan><tspan class="wd" style="animation-delay:0.44s">a </tspan><tspan class="wd" style="animation-delay:0.56s">new </tspan><tspan class="wd" style="animation-delay:0.68s">core </tspan><tspan class="wd" style="animation-delay:0.80s">skill. </tspan></text>
+<text x="56" y="208" class="by">Greg Brockman, president of OpenAI, on X</text>
+<rect x="56" y="244" width="40" height="2" fill="#2A2925"/>
+<text x="56" y="286" class="p">Taste, vision, agency and judgment turn AI output into something worth shipping. That's the work.</text>
+</svg>
