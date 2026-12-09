@@ -1,29 +1,25 @@
-<a href="https://github.com/Hisseiny">
-  <img src="assets/header.svg" width="100%" alt="Smj — AI engineer and builder. R&D at Accenture, founder of Verdict." />
-</a>
+<img src="assets/header.svg" width="100%" alt="hisseiny — AI engineer. I build systems that hold up outside the demo." />
 
 <br/>
 
-I build AI systems that have to work outside the demo: agents that test real websites, evals with real statistics, and offline AI for air-gapped engineering teams. Everything follows one rule: **code decides, models propose.**
+I build AI that has to work after the demo ends: agents that test real websites, evals backed by real statistics, and offline AI for air-gapped engineering teams. One rule runs through all of it: code decides, models propose.
 
 <br/>
 
-### Selected work
+### Work
 
-<p>
-  <a href="https://github.com/Hisseiny/Horama-"><img src="assets/card-horama.svg" width="49%" alt="Horama" /></a>
-  <a href="https://github.com/Hisseiny/agentmix"><img src="assets/card-claudemix.svg" width="49%" alt="claudemix" /></a>
-  <a href="https://hisseiny.github.io/levelo-marseille-tracker/"><img src="assets/card-velo.svg" width="49%" alt="Le Vélo Marseille tracker" /></a>
-  <img src="assets/card-replay.svg" width="49%" alt="Replay — offline transcription" />
-  <img src="assets/card-1nf.svg" width="49%" alt="1NF" />
-  <img src="assets/card-cloudos.svg" width="49%" alt="CloudOS" />
-</p>
+<a href="https://github.com/Hisseiny/Horama-"><img src="assets/work-horama.svg" width="100%" alt="Horama: an agent browses your site like a person" /></a>
+<a href="https://github.com/Hisseiny/agentmix"><img src="assets/work-claudemix.svg" width="100%" alt="claudemix: Claude orchestrates, GPT subagents execute" /></a>
+<a href="https://hisseiny.github.io/levelo-marseille-tracker/"><img src="assets/work-velo.svg" width="100%" alt="Velo tracker: live Marseille bike-share pipeline" /></a>
+<img src="assets/work-replay.svg" width="100%" alt="Replay: air-gapped transcription and search" />
+<img src="assets/work-1nf.svg" width="100%" alt="1NF: business OS for creators" />
+<img src="assets/work-cloudos.svg" width="100%" alt="CloudOS: self-hosted cloud storage in Rust" />
 
 <br/>
 
 ### How I build
 
-<img src="assets/principles.svg" width="100%" alt="Deterministic decides. Generative proposes. Measure, then claim. Ship it to real users." />
+<img src="assets/principles.svg" width="100%" alt="Deterministic decides. Generative proposes. Measure, then claim. Ship to real users." />
 
 <br/>
 
@@ -33,7 +29,7 @@ I build AI systems that have to work outside the demo: agents that test real web
 
 <br/>
 
-### Live activity
+### Lately
 
 <!--START_SECTION:activity-->
 <!--END_SECTION:activity-->
@@ -41,9 +37,9 @@ I build AI systems that have to work outside the demo: agents that test real web
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hisseiny/Hisseiny/output/snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hisseiny/Hisseiny/output/snake-light.svg" />
-  <img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/Hisseiny/Hisseiny/output/snake-dark.svg" width="100%" />
+  <img alt="Contribution graph" src="https://raw.githubusercontent.com/Hisseiny/Hisseiny/output/snake-dark.svg" width="100%" />
 </picture>
 
 <br/>
 
-<sub>MSc Applied AI · Eugenia School &nbsp;/&nbsp; Replit Ambassador &nbsp;/&nbsp; Paris ⇄ Toulouse &nbsp;/&nbsp; EN · FR</sub>
+<sub>MSc Applied AI at Eugenia School, Replit Ambassador. Writes in English and French.</sub>
