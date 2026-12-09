@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="200" viewBox="0 0 560 200" role="img" aria-label="claudemix — ('One Claude Code session: Claude orchestrates,', 'GPT subagents execute. ~110 lines of Node.')">
+<style>
+.t{font:700 28px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#F5F5F4;letter-spacing:-.03em}
+.d{font:400 15px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8A8A8E}
+.m{font:500 11px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;fill:#8A8A8E;letter-spacing:.1em}
+.n{font:500 11px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;fill:#3A3A3F;letter-spacing:.1em}
+.edge{stroke-dasharray:180 1400;animation:e 6s linear infinite}
+@keyframes e{to{stroke-dashoffset:-1580}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:p 2s ease-out infinite}
+@keyframes p{0%{transform:scale(1);opacity:.7}100%{transform:scale(3);opacity:0}}
+.in{opacity:0;animation:up .8s cubic-bezier(.2,.7,.2,1) 0.26s forwards}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+.flow{stroke-dasharray:4 6;animation:fl 1.2s linear infinite}@keyframes fl{to{stroke-dashoffset:-20}}
+.ex{animation:ex 3s ease-in-out infinite}@keyframes ex{0%,100%{fill:#16161A}50%{fill:#1D3A8F}}
+</style>
+<rect width="560" height="200" rx="16" fill="#0A0A0B"/>
+<g stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"><line x1="24" y1="0" x2="24" y2="200"/><line x1="48" y1="0" x2="48" y2="200"/><line x1="72" y1="0" x2="72" y2="200"/><line x1="96" y1="0" x2="96" y2="200"/><line x1="120" y1="0" x2="120" y2="200"/><line x1="144" y1="0" x2="144" y2="200"/><line x1="168" y1="0" x2="168" y2="200"/><line x1="192" y1="0" x2="192" y2="200"/><line x1="216" y1="0" x2="216" y2="200"/><line x1="240" y1="0" x2="240" y2="200"/><line x1="264" y1="0" x2="264" y2="200"/><line x1="288" y1="0" x2="288" y2="200"/><line x1="312" y1="0" x2="312" y2="200"/><line x1="336" y1="0" x2="336" y2="200"/><line x1="360" y1="0" x2="360" y2="200"/><line x1="384" y1="0" x2="384" y2="200"/><line x1="408" y1="0" x2="408" y2="200"/><line x1="432" y1="0" x2="432" y2="200"/><line x1="456" y1="0" x2="456" y2="200"/><line x1="480" y1="0" x2="480" y2="200"/><line x1="504" y1="0" x2="504" y2="200"/><line x1="528" y1="0" x2="528" y2="200"/><line x1="552" y1="0" x2="552" y2="200"/><line x1="0" y1="24" x2="560" y2="24"/><line x1="0" y1="48" x2="560" y2="48"/><line x1="0" y1="72" x2="560" y2="72"/><line x1="0" y1="96" x2="560" y2="96"/><line x1="0" y1="120" x2="560" y2="120"/><line x1="0" y1="144" x2="560" y2="144"/><line x1="0" y1="168" x2="560" y2="168"/><line x1="0" y1="192" x2="560" y2="192"/></g>
+<rect x=".5" y=".5" width="559" height="199" rx="15.5" fill="none" stroke="#1C1C1F"/>
+<rect class="edge" x=".5" y=".5" width="559" height="199" rx="15.5" fill="none" stroke="#3B6CFF" stroke-opacity=".7" style="animation-delay:-2.6s"/>
+<g class="in">
+<text x="32" y="44" class="n">02</text>
+<text x="64" y="44" class="m">DEVTOOLS · MULTI-MODEL</text>
+<text x="32" y="92" class="t">claudemix</text>
+<text x="32" y="122" class="d">One Claude Code session: Claude orchestrates,</text>
+<text x="32" y="142" class="d">GPT subagents execute. ~110 lines of Node.</text>
+<circle cx="37" cy="171" r="3.5" fill="#2BD576"/><circle class="pulse" cx="37" cy="171" r="3.5" fill="#2BD576"/>
+<text x="50" y="175" class="m">OPEN SOURCE</text>
+<text x="528" y="175" text-anchor="end" class="n">JAVASCRIPT</text>
+</g>
+<g transform="translate(408,28)"><circle cx="60" cy="16" r="12" fill="#3B6CFF"/><text x="60" y="20" text-anchor="middle" style="font:700 10px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;fill:#0A0A0B">C</text>
+<path class="flow" d="M60 28V48M60 48L20 74M60 48L60 74M60 48L100 74" stroke="#8A8A8E" fill="none"/>
+<rect class="ex" x="6" y="74" width="28" height="22" rx="5" stroke="#2A2A30"/><rect class="ex" style="animation-delay:.4s" x="46" y="74" width="28" height="22" rx="5" stroke="#2A2A30"/><rect class="ex" style="animation-delay:.8s" x="86" y="74" width="28" height="22" rx="5" stroke="#2A2A30"/>
+<text x="20" y="89" text-anchor="middle" style="font:500 9px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;fill:#8A8A8E">gpt</text><text x="60" y="89" text-anchor="middle" style="font:500 9px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;fill:#8A8A8E">gpt</text><text x="100" y="89" text-anchor="middle" style="font:500 9px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;fill:#8A8A8E">gpt</text></g>
+</svg>
