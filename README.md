@@ -1,27 +1,23 @@
-<img src="assets/header.svg" width="100%" alt="Certified AI builder. I turn ideas into AI people actually use, and I love every part of it." />
+<img src="assets/lab-hero.svg" width="100%" alt="Hisseiny. Curious by design. Building intelligence with intention." />
 
-<br/>
+I build AI that keeps working after the demo: agents that test real websites, evals backed by real statistics, and offline AI for air-gapped engineering teams.
 
-I build AI that keeps working after the demo: agents that test real websites, evals backed by real statistics, and offline AI for air-gapped engineering teams. One rule runs through all of it: code decides, models propose.
+<img src="assets/lab-team.svg" width="100%" alt="Six AI engineers. Zero merge rights. Claude Code, Codex, Devin, Replit, Gemini and Mistral. Human review before merge." />
 
-<br/>
+<img src="assets/lab-principles.svg" width="100%" alt="Code decides, models propose. Measure, then claim. Ship to real users." />
 
-### Work
+### Featured projects
 
-<a href="https://github.com/Hisseiny/Horama-"><img src="assets/work-horama.svg" width="100%" alt="Horama: an agent browses your site like a person" /></a>
-<a href="https://github.com/Hisseiny/agentmix"><img src="assets/work-claudemix.svg" width="100%" alt="claudemix: Claude orchestrates, GPT subagents execute" /></a>
-<a href="https://hisseiny.github.io/levelo-marseille-tracker/"><img src="assets/work-velo.svg" width="100%" alt="Velo tracker: live Marseille bike-share pipeline" /></a>
-<img src="assets/work-replay.svg" width="100%" alt="Replay: air-gapped transcription and search" />
-<img src="assets/work-1nf.svg" width="100%" alt="1NF: business OS for creators" />
-<img src="assets/work-cloudos.svg" width="100%" alt="CloudOS: self-hosted cloud storage in Rust" />
-
-<br/>
-
-### How I build
-
-<img src="assets/principles.svg" width="100%" alt="Deterministic decides. Generative proposes. Measure, then claim. Ship to real users." />
-
-<br/>
+<p align="center">
+<a href="https://github.com/Hisseiny/Horama-"><img src="assets/lab-horama.svg" width="32%" alt="Horama: Website-testing agents Code proves. Humans decide." /></a>
+<a href="https://github.com/Hisseiny/agentmix"><img src="assets/lab-claudemix.svg" width="32%" alt="claudemix: Claude orchestrates. GPT subagents execute." /></a>
+<a href="https://hisseiny.github.io/levelo-marseille-tracker/"><img src="assets/lab-velo.svg" width="32%" alt="Velo Tracker: Marseille bike-share data Refreshed every 10 minutes." /></a>
+</p>
+<p align="center">
+<img src="assets/lab-replay.svg" width="32%" alt="Replay: Air-gapped transcription and technical video search." />
+<img src="assets/lab-1nf.svg" width="32%" alt="1NF: Business OS for creators. SQL computes. AI drafts." />
+<img src="assets/lab-cloudos.svg" width="32%" alt="CloudOS: Self-hosted cloud storage built in Rust." />
+</p>
 
 ### Stack
 
@@ -49,12 +45,6 @@ I build AI that keeps working after the demo: agents that test real websites, ev
   <img src="https://cdn.simpleicons.org/modelcontextprotocol/000000/FAF9F5" height="30" alt="MCP" title="MCP" />&nbsp;&nbsp;&nbsp;
 </p>
 
-<img src="assets/ai-team.svg" width="100%" alt="Six AI engineers: Claude Code, Codex, Devin, Replit, Gemini and Mistral. Zero merge rights. They write fast. Every diff still goes through the one reviewer who can't be prompt-injected." />
-
-<img src="assets/quote.svg" width="100%" alt="Taste is a new core skill. Greg Brockman, president of OpenAI, on X. Taste, vision, agency and judgment turn AI output into something worth shipping." />
-
-<br/>
-
 ### Lately
 
 <!--START_SECTION:activity-->
@@ -72,6 +62,6 @@ I build AI that keeps working after the demo: agents that test real websites, ev
   <img alt="Contribution graph" src="https://raw.githubusercontent.com/Hisseiny/Hisseiny/output/snake-dark.svg" width="100%" />
 </picture>
 
-<br/>
-
 <sub>MSc Applied AI at Eugenia School, Replit Ambassador. Writes in English and French.</sub>
+
+<img src="assets/lab-footer.svg" width="100%" alt="The frontier is worth exploring. The work is making it useful." />
