@@ -1,8 +1,8 @@
-<img src="assets/header.svg" width="100%" alt="hisseiny — AI engineer. I build systems that hold up outside the demo." />
+<img src="assets/header.svg" width="100%" alt="hisseiny, certified AI builder. I turn ideas into AI people actually use, and I love every part of it." />
 
 <br/>
 
-I build AI that has to work after the demo ends: agents that test real websites, evals backed by real statistics, and offline AI for air-gapped engineering teams. One rule runs through all of it: code decides, models propose.
+I build AI that keeps working after the demo: agents that test real websites, evals backed by real statistics, and offline AI for air-gapped engineering teams. One rule runs through all of it: code decides, models propose.
 
 <br/>
 
