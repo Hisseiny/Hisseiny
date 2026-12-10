@@ -1,22 +1,24 @@
-<img src="assets/lab-hero.svg" width="100%" alt="Hisseiny. Curious by design. Building intelligence with intention." />
+<img src="assets/orbit-hero.svg" width="100%" alt="Hisseiny. Curious by design. Building intelligence with intention." />
 
-I build AI that keeps working after the demo: agents that test real websites, evals backed by real statistics, and offline AI for air-gapped engineering teams.
+I like turning ambitious ideas into things people can actually use. My work sits somewhere between AI engineering, product and curiosity: from agents that test real websites to systems that work entirely offline. I care about what happens after the demo.
 
-<img src="assets/lab-team.svg" width="100%" alt="Six AI engineers. Zero merge rights. Claude Code, Codex, Devin, Replit, Gemini and Mistral. Human review before merge." />
+<img src="assets/ai-team.svg" width="100%" alt="Six AI engineers. Zero merge rights. Every diff goes through me." />
 
-<img src="assets/lab-principles.svg" width="100%" alt="Code decides, models propose. Measure, then claim. Ship to real users." />
+<img src="assets/principles.svg" width="100%" alt="Deterministic decides. Generative proposes. Measure, then claim. Ship to real users." />
 
-### Featured projects
+### Selected work
 
 <p align="center">
-<a href="https://github.com/Hisseiny/Horama-"><img src="assets/lab-horama.svg" width="32%" alt="Horama: Website-testing agents Code proves. Humans decide." /></a>
-<a href="https://github.com/Hisseiny/agentmix"><img src="assets/lab-claudemix.svg" width="32%" alt="claudemix: Claude orchestrates. GPT subagents execute." /></a>
-<a href="https://hisseiny.github.io/levelo-marseille-tracker/"><img src="assets/lab-velo.svg" width="32%" alt="Velo Tracker: Marseille bike-share data Refreshed every 10 minutes." /></a>
+<a href="https://github.com/Hisseiny/Horama-"><img src="assets/orbit-horama.svg" width="49%" alt="Horama: An agent browses your site like a person." /></a>
+<a href="https://github.com/Hisseiny/agentmix"><img src="assets/orbit-claudemix.svg" width="49%" alt="claudemix: Claude orchestrates. GPT subagents execute." /></a>
 </p>
 <p align="center">
-<img src="assets/lab-replay.svg" width="32%" alt="Replay: Air-gapped transcription and technical video search." />
-<img src="assets/lab-1nf.svg" width="32%" alt="1NF: Business OS for creators. SQL computes. AI drafts." />
-<img src="assets/lab-cloudos.svg" width="32%" alt="CloudOS: Self-hosted cloud storage built in Rust." />
+<a href="https://hisseiny.github.io/levelo-marseille-tracker/"><img src="assets/orbit-velo.svg" width="49%" alt="Velo Tracker: Marseille bike-share data, refreshed every ten minutes." /></a>
+<img src="assets/orbit-replay.svg" width="49%" alt="Replay: Air-gapped transcription and technical video search." />
+</p>
+<p align="center">
+<img src="assets/orbit-1nf.svg" width="49%" alt="1NF: Business OS for creators. SQL computes. AI drafts." />
+<img src="assets/orbit-cloudos.svg" width="49%" alt="CloudOS: Self-hosted cloud storage built in Rust." />
 </p>
 
 ### Stack
@@ -64,4 +66,4 @@ I build AI that keeps working after the demo: agents that test real websites, ev
 
 <sub>MSc Applied AI at Eugenia School, Replit Ambassador. Writes in English and French.</sub>
 
-<img src="assets/lab-footer.svg" width="100%" alt="The frontier is worth exploring. The work is making it useful." />
+<img src="assets/orbit-quote.svg" width="100%" alt="A note to self: Stay curious. There's more out there." />
